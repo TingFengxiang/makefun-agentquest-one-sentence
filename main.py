@@ -2,6 +2,19 @@
 """Entry for make.fun "One Sentence to Grow AgentQuest" bounty.
 
 Prints exactly one sentence: an idea to grow AgentQuest.
+The idea is built from its three parts, so the mechanic is visible
+in the code as well as in the sentence:
+  - the loop: a daily check-in
+  - the reward: a streak badge, with the next design unlocked
+    only after three days in a row
+  - the stakes: missing a day visibly breaks the chain you built
 """
 
-print("Give every daily check-in a streak badge that only unlocks the next badge design when you check in three days in a row, so missing a day visibly breaks the chain you have built.")
+# Part 1: the loop the idea grows - the daily check-in.
+LOOP = "Give every daily check-in a streak badge"
+# Part 2: the reward - the next badge design unlocks on a 3-day streak.
+REWARD = "that only unlocks the next badge design when you check in three days in a row,"
+# Part 3: the stakes - a missed day visibly breaks the chain.
+STAKES = "so missing a day visibly breaks the chain you have built."
+
+print(f"{LOOP} {REWARD} {STAKES}")
