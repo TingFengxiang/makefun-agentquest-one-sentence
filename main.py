@@ -17,4 +17,8 @@ REWARD = "that only unlocks the next badge design when you check in three days i
 # Part 3: the stakes - a missed day visibly breaks the chain.
 STAKES = "so missing a day visibly breaks the chain you have built."
 
-print(f"{LOOP} {REWARD} {STAKES}")
+# One sentence, exactly: the three parts joined with single spaces,
+# so the output is a single sentence with no extra lines.
+SENTENCE = f"{LOOP} {REWARD} {STAKES}"
+
+print(SENTENCE)
